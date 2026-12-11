@@ -2,6 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,50:16213E,100:E94560&height=200&section=header&text=NUVEX&fontSize=64&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=All-in-One%20Creator%20%26%20Business%20Platform&descSize=20&descAlignY=58" alt="Nuvex" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/nuvex-logo.png" alt="Nuvex logo" width="140" />
+</p>
+
 <h3 align="center">Build websites, stores, trading platforms and trading bots.<br/>Own an advanced profile. Create with AI.</h3>
 
 <p align="center">
